@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "license": "MIT",
-  "description": "A playable browser orchestra with generative melodies and acoustic-electronic textures.",
+  "description": "A browser orchestra that transforms your notes into rhythmic, evolving acoustic and electronic soundscapes.",
   "author": "rvira",
   "repository": {
     "type": "git",

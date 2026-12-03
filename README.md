@@ -1,6 +1,6 @@
 # Symphone
 
-A browser orchestra combining acoustic instruments and electronic textures.
+A browser orchestra that transforms your notes into rhythmic, evolving acoustic and electronic soundscapes.
 
 Choose notes, shape an ensemble and let Symphone compose the rhythm. Includes 12 scenes, instrument re-evolution, live pads, orchestral swells and browser recording.
 
