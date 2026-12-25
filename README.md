@@ -6,9 +6,9 @@ Choose notes, shape an ensemble and let Symphone compose the rhythm. Includes 12
 
 ## Product Showcase Video
 
-<video src="https://raw.githubusercontent.com/rvira/symphone/main/videos/symphone-introduction.mp4" controls preload="metadata" width="100%"></video>
+[![Watch Symphone introduction video on YouTube](https://img.youtube.com/vi/HYC2as4PIcE/hqdefault.jpg)](https://youtu.be/HYC2as4PIcE)
 
-> **[Watch or download the introduction video](videos/symphone-introduction.mp4)**
+> **[Watch on YouTube](https://youtu.be/HYC2as4PIcE)**
 
 ## Run locally
 
